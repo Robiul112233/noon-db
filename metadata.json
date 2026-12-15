@@ -1,0 +1,8 @@
+{
+  "name": "Telegram Bot Premium \u0026 Membership Console",
+  "description": "Advanced owner-only premium subscription, quota enforcement, payment verification, and membership management system for Telegram bots.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
